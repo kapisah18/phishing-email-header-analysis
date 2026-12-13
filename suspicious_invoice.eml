@@ -1,0 +1,45 @@
+Return-Path: <bounce-9482@mailer-dispatch.example.org>
+Delivered-To: finance.ops@corp-target.example.com
+Received: from mail.corp-target.example.com (198.51.100.12)
+        by mx1.corp-target.example.com with ESMTPS id 94kLm2910x
+        for <finance.ops@corp-target.example.com>;
+        Mon, 07 Dec 2026 09:42:18 +0000 (UTC)
+Received: from srv42.mailer-dispatch.example.org (srv42.mailer-dispatch.example.org [203.0.113.45])
+        by mail.corp-target.example.com with ESMTP id 71aBc8392z
+        for <finance.ops@corp-target.example.com>;
+        Mon, 07 Dec 2026 09:42:15 +0000 (UTC)
+Authentication-Results: mail.corp-target.example.com;
+        spf=fail (mail.corp-target.example.com: domain of bounce-9482@mailer-dispatch.example.org does not designate 203.0.113.45 as permitted sender) smtp.mailfrom=bounce-9482@mailer-dispatch.example.org;
+        dkim=none;
+        dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=micros0ft-billing.example.com
+From: "Microsoft 365 Billing Support" <billing@micros0ft-billing.example.com>
+Reply-To: <support-desk@urgent-verify-portal.example.org>
+To: <finance.ops@corp-target.example.com>
+Subject: [ACTION REQUIRED] Overdue Invoice #INV-88492 - Account Suspension Notice
+Date: Mon, 07 Dec 2026 09:42:10 +0000
+Message-ID: <20261207094210.88492@srv42.mailer-dispatch.example.org>
+X-Originating-IP: [203.0.113.45]
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_4412_9920183.1733564530"
+
+------=_Part_4412_9920183.1733564530
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Dear Customer,
+
+Your Microsoft 365 Enterprise subscription payment (Invoice #INV-88492 for $1,420.00) failed during automatic renewal. 
+To prevent immediate service suspension within 24 hours, please review the attached invoice statement and verify your billing credentials at:
+
+http://login-micros0ft-auth.example.org/owa/session-verify?id=88492
+
+Regards,
+Microsoft 365 Billing Team
+
+------=_Part_4412_9920183.1733564530
+Content-Type: application/octet-stream; name="Invoice_INV-88492.html"
+Content-Disposition: attachment; filename="Invoice_INV-88492.html"
+Content-Transfer-Encoding: base64
+
+PCFET0NUWVBFIGh0bWw+PGh0bWw+PGJvZHk+PHNjcmlwdD53aW5kb3cubG9jYXRpb24uaHJlZj0iaHR0cDovL2xvZ2luLW1pY3JvczBmdC1hdXRoLmV4YW1wbGUub3JnL293YS9zZXNzaW9uLXZlcmlmeT9pZD04ODQ5MiI7PC9zY3JpcHQ+PC9ib2R5PjwvaHRtbD4=
+------=_Part_4412_9920183.1733564530--
